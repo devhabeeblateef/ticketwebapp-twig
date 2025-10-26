@@ -1,0 +1,58 @@
+{% extends 'base.twig' %}
+{% block content %}
+<section class="bg-indigo-700 text-white min-h-[500px] relative overflow-hidden pb-48 lg:pb-64">
+   
+    <div class="container mx-auto px-4 pt-12 text-center relative z-10">
+        <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight mb-4 fade-in-up">TicketApp</h1>
+        <p class="text-xl md:text-2xl text-indigo-200 mb-8 max-w-2xl mx-auto fade-in-up animation-delay-200">
+            Manage support tickets in one place. Fast. Simple. Cross-framework demo.
+        </p>
+
+
+        <div class="flex flex-col sm:flex-row justify-center gap-4 fade-in-up animation-delay-400">
+           
+            <a class="btn btn-primary bg-white text-indigo-600 hover:bg-gray-100 font-semibold py-3 px-8 rounded-full transition duration-300 shadow-lg hover:shadow-xl hover:scale-[1.03]"
+               href="/auth/login">
+                Login
+            </a>
+            <a class="btn btn-primary border border-indigo-300 text-indigo-200 hover:bg-white font-semibold py-3 px-8 rounded-full transition duration-300 hover:scale-[1.03]"
+               href="/auth/signup">
+                Get Started
+            </a>
+        </div>
+    </div>
+
+    <div class="absolute inset-x-0 bottom-0 pointer-events-none">
+
+        <div class="absolute inset-0 z-0">
+            <div class="absolute top-1/2 left-1/4 w-96 h-96 bg-indigo-500 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob" aria-hidden="true"></div>
+            <div class="absolute top-0 right-1/4 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-xl opacity-30 animate-blob animation-delay-2000" aria-hidden="true"></div>
+        </div>
+
+        {% include 'partials/hero-wave.twig' with { wave_color: '#f9fafb' } %}
+    </div>
+</section>
+
+<section class="bg-gray-50 py-16 md:py-24">
+    <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+
+        <div class="bg-white p-6 rounded-xl shadow-lg transition duration-300 group hover:shadow-2xl hover:border-b-4 hover:border-indigo-500 fade-in-up">
+            <span class="text-3xl text-indigo-500 mb-3 block transition duration-300 group-hover:scale-110" aria-hidden="true">🔒</span>
+            <h3 class="text-xl font-bold mb-2 transition duration-300 group-hover:text-indigo-600">Secure Auth</h3>
+            <p class="text-gray-600">Simulated session tokens in localStorage</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-lg transition duration-300 group hover:shadow-2xl hover:border-b-4 hover:border-indigo-500 fade-in-up animation-delay-200">
+            <span class="text-3xl text-indigo-500 mb-3 block transition duration-300 group-hover:scale-110" aria-hidden="true">📝</span>
+            <h3 class="text-xl font-bold mb-2 transition duration-300 group-hover:text-indigo-600">Full CRUD</h3>
+            <p class="text-gray-600">Create, view, edit and delete tickets.</p>
+        </div>
+
+        <div class="bg-white p-6 rounded-xl shadow-lg transition duration-300 group hover:shadow-2xl hover:border-b-4 hover:border-indigo-500 fade-in-up animation-delay-400">
+            <span class="text-3xl text-indigo-500 mb-3 block transition duration-300 group-hover:scale-110" aria-hidden="true">📱</span>
+            <h3 class="text-xl font-bold mb-2 transition duration-300 group-hover:text-indigo-600">Responsive</h3>
+            <p class="text-gray-600">Mobile-first layout and accessibility features.</p>
+        </div>
+    </div>
+</section>
+{% endblock %}
