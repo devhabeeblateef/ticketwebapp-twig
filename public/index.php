@@ -3,13 +3,11 @@ require_once __DIR__ . '/../vendor/autoload.php';
 
 $loader = new \Twig\Loader\FilesystemLoader(__DIR__ . '/../templates');
 $twig = new \Twig\Environment($loader, [
-    'cache' => false, // turn off for dev
+    'cache' => false, 
 ]);
 
 $path = parse_url($_SERVER['REQUEST_URI'], PHP_URL_PATH);
 
-// Simple route map for server-rendered pages.
-// Note: authentication and session token handled client-side (localStorage).
 switch ($path) {
     case '/':
     case '/landing':
