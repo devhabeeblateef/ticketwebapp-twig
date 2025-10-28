@@ -6,7 +6,7 @@
 
 TicketApp is a support ticket management system that looks like it was designed by Neo himself after he took the red pill and discovered the true nature of customer support. This isn't your grandmother's ticket system, unless your grandmother has excellent taste in UI design.
 
-This is the **Twig implementation** of TicketApp. Looking for other versions? Check out the [main repository](https://github.com/devhabeeblateef/ticketwebapp) for React and Vue.js implementations.
+This is the **Twig implementation** of TicketApp. 
 
 ### 🎭 Features That'll Make You Go "Whoa!"
 
@@ -82,9 +82,8 @@ This is the **Twig implementation** of TicketApp. Looking for other versions? Ch
 This Twig implementation is part of a multi-framework project. To explore other versions:
 
 - **React Version**: `https://github.com/devhabeeblateef/ticketwebapp-react`
-- **Vue.js Version**: `https://github.com/devhabeeblateef/ticketwebapp-vue`
+- **Vue.js Version**: `https://github.com/devhabeeblateef/ticket-web-app-vue`
 - **Twig Version** (you're here): `https://github.com/devhabeeblateef/ticketwebapp-twig`
-- **Main Repository**: `https://github.com/devhabeeblateef/ticketwebapp` *(with shared assets)*
 
 Each implementation maintains the exact same:
 - **Layout structure** (wavy hero, glowing circles, card boxes)
